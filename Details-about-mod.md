@@ -1,0 +1,16 @@
+This page is... 
+
+
+
+
+
+**UNFINISHED!!!!!** it takes a while 😬
+
+
+RedRedRed is a **MCREATOR MOD**. Not a normal gradle/java/IntellJIdea/VSCode/VSCodium/pure mod you see 24/7.
+
+RedRedRed runs on Minecraft 1.21.8, NeoForge versionnnnn... whatever MCreator 2026.1 supported and higher.
+
+RedRedRed has bugs, and it is NOT AI Generated.
+
+RedRedRed is RedRedRed! It's true.
