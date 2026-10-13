@@ -1,0 +1,3 @@
+the footer is still in development! Anyways...
+
+RedRedRed 2025-2026 | alisteveman12 | MIT
