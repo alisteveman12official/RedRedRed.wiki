@@ -3,4 +3,4 @@
 Welcome
 
 
-Do not )0ine the new bl938 in v1.9.9,9,9,29w9w916.1 or y
+Do not mine the new bl9k8 in v1.29916.1 or you'll reg i
