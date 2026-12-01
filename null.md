@@ -3,4 +3,6 @@
 Welcome
 
 
-Do not mine the new bl9k8 in v1.29916.1 or you'll reg i
+Do not mine the new blokc in v21.20.162 or you'll regret it plus remo6273ve the 2stwos vrm the fersoin
+
+you'''
