@@ -13,4 +13,5 @@ The Richmension Dimension is a dimension! JK, Actually, it has **a TON of Diamon
 Ignore the fact it's 30 seconds after the first commit, and well, it must be a player. The model clearly says... I do not wanna break the 4th wall- I JUST BROKE IT NOOOO
 
 anyways so the player (and like a bajillion more since there's so many of them) went into richmension and got so greedy he got stuck. NOW THAT IS A CREEPYPASTA TYPE LORE... then he... uhh... _{breaks the 4th wall by trying to find the entity}_ SORRY SORRY UHH Can someone go there and take a pic for me?
-
+## Part 1C:
+I'm still trying to find the entity but... wanna know on Richmension's past? Well, back then, before the portal was found, it had life! While all life  is extinct from commands and spawning (You'll see them in v1.0.16 hopefully!) for now. See, there were no "Diamond Caves of Doom™" back then. There was no lava in there. they were just tiny small caves with LIFE in them. Now? Players (allegadly, gahh how do I spell that word? alelgiasgle? NO.) came and mined until they... creaturized? I guess? I WANT THE IMAGE SCREENSHOT OR ELSE ILL BREAK THE 17TH WALL AND FIND IT THROUGH THE SOURCE CODE
