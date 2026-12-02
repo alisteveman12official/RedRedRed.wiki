@@ -15,3 +15,9 @@ Ignore the fact it's 30 seconds after the first commit, and well, it must be a p
 anyways so the player (and like a bajillion more since there's so many of them) went into richmension and got so greedy he got stuck. NOW THAT IS A CREEPYPASTA TYPE LORE... then he... uhh... _{breaks the 4th wall by trying to find the entity}_ SORRY SORRY UHH Can someone go there and take a pic for me?
 ## Part 1C:
 I'm still trying to find the entity but... wanna know on Richmension's past? Well, back then, before the portal was found, it had life! While all life  is extinct from commands and spawning (You'll see them in v1.0.16 hopefully!) for now. See, there were no "Diamond Caves of Doom™" back then. There was no lava in there. they were just tiny small caves with LIFE in them. Now? Players (allegadly, gahh how do I spell that word? alelgiasgle? NO.) came and mined until they... creaturized? I guess? I WANT THE IMAGE SCREENSHOT OR ELSE ILL BREAK THE 17TH WALL AND FIND IT THROUGH THE SOURCE CODE
+## Part 1D: The finale
+Hey guys! We lost a uhh member whilist trying to find... THE ENTITY.
+<img width="957" height="547" alt="image" src="https://github.com/user-attachments/assets/8cb7b5e6-8741-41b0-89e0-25c23cc4e104" />
+He will be missed
+We will never know what happened to him
+We do however know where
