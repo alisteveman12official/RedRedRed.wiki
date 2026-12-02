@@ -18,6 +18,12 @@ I'm still trying to find the entity but... wanna know on Richmension's past? Wel
 ## Part 1D: The finale
 Hey guys! We lost a uhh member whilist trying to find... THE ENTITY.
 <img width="957" height="547" alt="image" src="https://github.com/user-attachments/assets/8cb7b5e6-8741-41b0-89e0-25c23cc4e104" />
-He will be missed
-We will never know what happened to him
-We do however know where
+He will be missed.
+
+We will never know what actual entity killed him.
+
+We do however know where he died.
+
+See that LARGE cave with lava? That's where 90% of the creature population grew. Bro got smoked down there.
+Read this: ERROR STRING NOT FOUND
+Hope that helps!
