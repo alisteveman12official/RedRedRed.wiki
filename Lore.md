@@ -33,9 +33,14 @@ Hope that helps!
 sorry that was the radio at our team members trying to find the... wait...
 
 [RADIO NOISES] HELP
-sorry what
+
+[NARRARATOR] sorry what
+
 [RADIO NOISES] PLEASE HELP
-uhh (THE END... for now)
+
+[NARRARATOR] uhh... (turns off the radio)
+
+(THE END... for now)
 
 # Part 2: Coming Soon
 READ THE TEXT ABOVE ME
