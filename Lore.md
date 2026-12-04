@@ -34,13 +34,14 @@ sorry that was the radio at our team members trying to find the... wait...
 
 [RADIO NOISES] HELP
 
-[NARARATOR] sorry what
+[NARRATOR] sorry what
 
 [RADIO NOISES] PLEASE HELP THEY'RE TRYING TO [radio goes BRSSHHH]
 
-[NARARATOR] uhh... sorry I have to get my tea (turns off the radio)
+[NARRATOR] uhh... sorry I have to get my tea (turns off the radio)
 
 (THE END... for now)
 
 # Part 2: Coming Soon
+
 READ THE TEXT ABOVE ME
