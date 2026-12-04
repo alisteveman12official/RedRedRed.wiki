@@ -27,3 +27,15 @@ We do however know where he died.
 See that LARGE cave with lava? That's where 90% of the creature population grew. Bro got smoked down there.
 Read this: ERROR STRING NOT FOUND
 Hope that helps!
+## Part 1?: The ?
+! HELP HELPELP HELPELP HELPE 
+
+sorry that was the radio at our team members trying to find the... wait...
+
+[RADIO NOISES] HELP
+sorry what
+[RADIO NOISES] PLEASE HELP
+uhh (THE END... for now)
+
+# Part 2: Coming Soon
+READ THE TEXT ABOVE ME
