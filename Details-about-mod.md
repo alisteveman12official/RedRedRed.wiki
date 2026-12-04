@@ -13,4 +13,4 @@ RedRedRed runs on Minecraft 1.21.8, NeoForge versionnnnn... whatever MCreator 20
 
 RedRedRed has bugs, and it is NOT AI Generated. _(It makes complete sense, how is a MCreator mod AI generated? None of the assets are AI though! explains why the horrible assets exist.)_
 
-RedRedRed is RedRedRed! It's true.
+RedRedRed is RedRedRed! It's true- Oh my uhh phone is ringin'... Lore narrator? yeah? You want tea? Sorry but you ROBBED MY WHOLE SHOP LAST WEEK. YEAH. How did you fo- (hangs up) OH COME ON
