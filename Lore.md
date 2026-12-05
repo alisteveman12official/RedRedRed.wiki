@@ -45,4 +45,6 @@ sorry that was the radio at our team members trying to find the... wait...
 # Part 2: What is a Theramanion??
 
 ## Part 2A:
-So, you may have been wondering what is the theramanion dimension. See those unstable slippery blocks? Those are... questionably questionable. So like, can someone take a pic? and tea? plz?
+So, you may have been wondering what is the theramanion dimension. See those unstable slippery blocks? Those are... questionably questionable. So like, can someone take a pic? and tea? plz? Anyways, The Theramanion Dimension has Thera Blocks. They are so slippery you instead go FASTER instead of SLOWER when stopped moving. It's like negative friction of some sorts!
+
+I NEED THAT PIC AND 800KILOGRAMS OF TEA- oh sorry QnA narrator told me to shut up, the whole wiki heard me
