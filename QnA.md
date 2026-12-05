@@ -9,3 +9,12 @@ A: Minecraft 1.21.8, NeoForge [whatever MCreator 2026.1 supported and higher]
 
 Q: Is RedRedRed useful or silly?
 A: 50/50. Some features are cool, while some are dumb... like the lore narrator.
+
+(Lore Narrator reaches part 2)
+
+WHERE IS MY PHONE
+
+AHH
+
+*tells lore narrator to shut up*
+THAt ... was a close one.
