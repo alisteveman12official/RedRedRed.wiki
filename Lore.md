@@ -42,6 +42,7 @@ sorry that was the radio at our team members trying to find the... wait...
 
 (THE END... for now)
 
-# Part 2: Coming Soon
+# Part 2: What is a Theramanion??
 
-READ THE TEXT ABOVE ME
+## Part 2A:
+So, you may have been wondering what is the theramanion dimension. See those unstable slippery blocks? Those are... questionably questionable. So like, can someone take a pic? and tea? plz?
