@@ -44,7 +44,21 @@ sorry that was the radio at our team members trying to find the... wait...
 
 # Part 2: What is a Theramanion??
 
-## Part 2A:
+## Part 2A: What is it???
 So, you may have been wondering what is the theramanion dimension. See those unstable slippery blocks? Those are... questionably questionable. So like, can someone take a pic? and tea? plz? Anyways, The Theramanion Dimension has Thera Blocks. They are so slippery you instead go FASTER instead of SLOWER when stopped moving. It's like negative friction of some sorts!
 
 I NEED THAT PIC AND 800KILOGRAMS OF TEA- oh sorry QnA narrator told me to shut up, the whole wiki heard me
+## Part 2B: Not Again!
+guys I have a confession
+<img width="1920" height="1094" alt="2026-12-05_10 08 54" src="https://github.com/user-attachments/assets/7a827dc7-6130-4ad4-a858-8db873c99566" />
+<img width="1920" height="1094" alt="2026-12-05_10 07 20" src="https://github.com/user-attachments/assets/3c9be42d-faa5-4ecc-8198-7eb0b6ae4920" />
+<img width="1920" height="1094" alt="2026-12-05_10 07 12" src="https://github.com/user-attachments/assets/7d4ed0f5-c069-48ce-a9b8-a43476cdefcc" />
+<img width="1920" height="1094" alt="2026-12-05_10 07 03" src="https://github.com/user-attachments/assets/1f76ff86-e86e-4dc0-a95a-85483588447c" />
+I told him to go
+then he'll get $5,000,000
+the drone lived but he didn't
+## Part 2C: Why pillager there? WHY
+So the Pillagers. They came and replaced life. SOMEHOW, they replaced the... unknown Thera Stone with some ugly planks (not Oak, nor the Vanilla ones)
+Why? IDK, they just exist. They also stole my tea. Hmm.
+
+So why did they move there? The overworld was prob too normal.
