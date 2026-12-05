@@ -18,3 +18,10 @@ AHH
 
 *tells lore narrator to shut up*
 THAt ... was a close one.
+
+Q: Will RedRedRed damage my world?
+A: No, unless you typed in "/warningaccept true".
+
+Q: What is the worst fe-
+??: THE STUPID LEVI-BLOCK-
+A: I mean the Levi-Block
