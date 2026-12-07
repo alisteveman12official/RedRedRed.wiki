@@ -4,7 +4,8 @@
 1. []null!
 2. Ancient Debug: Drops all the Portal Igniters. Why did I make it? I dunno.
 3. Yoylepaint
-4. Thera Stone (and the Ruined variant)
+4. block400: Every (non-destructive) value set to 400
+5. Thera Stone (and the Ruined variant)
 ### Items
 1. Gradle Error
 2. 3.14th of the TPOT music disc
