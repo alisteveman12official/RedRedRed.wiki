@@ -1,4 +1,4 @@
-# Upcoming Features (note: A = Added into developing version, P = Planned, C = Canceled)
+# Upcoming Features (note: A = Added into developing version, P = Planned, C = Canceled, and "?" = Unknown for now)
 ## v1.0.16 Features:
 ### Blocks:
 1. []null! (A)
@@ -10,7 +10,7 @@
 1. Gradle Error (A)
 2. 3.14th of the TPOT music disc (P)
 ## v1.0.17 Features:
-This section of the page is coming soon!
+Richmension Creature: Looks bad, was planned for v1.0.16 until MCreator died before it could save it. (?)
 
 # Only read the bottom part after you read the QnA page!
 ...
