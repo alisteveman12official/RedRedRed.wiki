@@ -1,14 +1,14 @@
-# Upcoming Features
+# Upcoming Features (note: A = Added into developing version, P = Planned, C = Canceled)
 ## v1.0.16 Features:
 ### Blocks:
-1. []null!
-2. Ancient Debug: Drops all the Portal Igniters. Why did I make it? I dunno.
-3. Yoylepaint
-4. block400: Every (non-destructive) value set to 400
-5. Thera Stone (and the Ruined variant)
+1. []null! (A)
+2. Ancient Debug: Drops all the Portal Igniters. Why did I make it? I dunno. (A)
+3. Yoylepaint (P)
+4. block400: Every (non-destructive) value set to 400 (P)
+5. Thera Stone (and the Ruined variant) (P)
 ### Items
-1. Gradle Error
-2. 3.14th of the TPOT music disc
+1. Gradle Error (A)
+2. 3.14th of the TPOT music disc (P)
 ## v1.0.17 Features:
 This section of the page is coming soon!
 
@@ -54,7 +54,7 @@ here
 Starting in 3, 2, 1...
  
  
-Welcome to the "hello guys im so bored" channel!
+Welcome to the "hello guys I'm so bored" channel!
  
 huh? QnA Narrator is calling me... hello! ok? WHAT?! WHOA. SO YOU'RE TELLING ME THAT Lore Narrator JUST DID THAT?? DOES HE HAVE COMMON SENSE??? Bye!
  
