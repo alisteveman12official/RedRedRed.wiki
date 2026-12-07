@@ -10,7 +10,7 @@
 1. Gradle Error (A)
 2. 3.14th of the TPOT music disc (P)
 ## v1.0.17 Features:
-Richmension Creature: Looks bad, was planned for v1.0.16 until MCreator died before it could save it. (?)
+1. Richmension Creature: Looks bad, was planned for v1.0.16 until MCreator died before it could save it. (?)
 
 # Only read the bottom part after you read the QnA page!
 ...
